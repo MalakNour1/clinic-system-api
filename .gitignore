@@ -1,0 +1,44 @@
+## .NET / Visual Studio
+**/[Bb]in/
+**/[Oo]bj/
+**/out/
+**/*.user
+**/*.userosscache
+**/*.sln.docstates.config
+**/*.suo
+**/*.userprefs
+**/*.publish.xml
+*.nupkg
+*.snk
+*.dbmdl
+*.jfm
+project.lock.json
+project.assets.json
+callstack.xml
+*.log
+
+## JetBrains Rider / ReSharper
+.idea/
+.idea/.idea.*/
+**/*.idea.sln.iml
+*.iml
+*.DotSettings.user
+_ReSharper*/
+[Rr]e[Ss]harper*/
+[Tt]est[Rr]esults*/
+[Bb]enchmark[Dd]ot[Nn]et[Aa]rtifacts/
+obj/
+!obj/project.assets.json
+
+## Local secrets & environment files
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+*.pfx
+*.p12
+
+## OS & misc
+.DS_Store
+Thumbs.db
+/packages/
