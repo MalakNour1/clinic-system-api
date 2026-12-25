@@ -1,6 +1,6 @@
-@ClinicSystem.Api_HostAddress = http://localhost:5016
+@ClinicSystem.Api_HostAddress = https://localhost:7025/api
 
-GET {{ClinicSystem.Api_HostAddress}}/weatherforecast/
+GET {{ClinicSystem.Api_HostAddress}}/clinics
 Accept: application/json
 
 ###
