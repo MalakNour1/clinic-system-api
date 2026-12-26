@@ -1,0 +1,42 @@
+[
+  {
+    "fullName": "Dr. Ahmed Hassan",
+    "email": "ahmed.hassan@clinicsystem.com",
+    "phone": "01012345601",
+    "yearsOfExperience": 15,
+    "title": "Consultant",
+    "clinicId": 3
+  },
+  {
+    "fullName": "Dr. Mona El-Sayed",
+    "email": "mona.elsayed@clinicsystem.com",
+    "phone": "01012345602",
+    "yearsOfExperience": 10,
+    "title": "Specialist",
+    "clinicId": 4
+  },
+  {
+    "fullName": "Dr. Karim Mahmoud",
+    "email": "karim.mahmoud@clinicsystem.com",
+    "phone": "01012345603",
+    "yearsOfExperience": 18,
+    "title": "Consultant",
+    "clinicId": 5
+  },
+  {
+    "fullName": "Dr. Sara Ibrahim",
+    "email": "sara.ibrahim@clinicsystem.com",
+    "phone": "01012345604",
+    "yearsOfExperience": 7,
+    "title": "Resident",
+    "clinicId": 6
+  },
+  {
+    "fullName": "Dr. Omar Tarek",
+    "email": "omar.tarek@clinicsystem.com",
+    "phone": "01012345605",
+    "yearsOfExperience": 12,
+    "title": "Specialist",
+    "clinicId": 7
+  }
+]

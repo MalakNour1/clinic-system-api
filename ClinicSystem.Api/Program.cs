@@ -21,7 +21,9 @@ builder.Services.AddDbContext<ClinicDbContext>(options =>
 });
 
 builder.Services.AddScoped(typeof(IGenericRepository<>) , typeof(GenericRepository<>)); // Repository Layer
+builder.Services.AddScoped<IDoctorRepository, DoctorRepository>();
 builder.Services.AddScoped<IClinicService, ClinicService>(); // Service Layer
+builder.Services.AddScoped<IDoctorService, DoctorService>(); 
 builder.Services.AddAutoMapper(x =>
 {
     x.AddProfile(new MappingProfile());

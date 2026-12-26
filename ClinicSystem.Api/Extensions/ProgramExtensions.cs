@@ -33,6 +33,7 @@ public static class ProgramExtensions
         
         var folderPath = Path.Combine(app.Environment.ContentRootPath, "DataSeeding" , "Files");
         await ClinicDataSeeder.DataSeeder(dbContext, folderPath, logger);
+        await DoctorDataSeeder.DataSeeder(dbContext, folderPath, logger);
     }
     
 }

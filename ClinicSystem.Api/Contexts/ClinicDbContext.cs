@@ -6,9 +6,9 @@ namespace ClinicSystem.Api.Contexts;
 public class ClinicDbContext : DbContext
 {
     public ClinicDbContext(DbContextOptions<ClinicDbContext> options)
-    : base(options)
+        : base(options)
     {
-        
+
     }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -16,6 +16,7 @@ public class ClinicDbContext : DbContext
         // To apply configurations we override this method.
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(ClinicDbContext).Assembly);
     }
-    
-    public DbSet<Clinic> Clinics {get; set;}
+
+    public DbSet<Clinic> Clinics { get; set; }
+    public DbSet<Doctor> Doctors { get; set; }
 }
